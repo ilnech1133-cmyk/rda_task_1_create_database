@@ -1,4 +1,4 @@
-CREATE DATABASE ShopDB;
+
 USE ShopDB;
 
 CREATE TABLE Products (
@@ -6,7 +6,7 @@ CREATE TABLE Products (
     Name VARCHAR(50),
     Description VARCHAR(100),
     Price INT,
-    WarehouseAmount INT,
+    WarehouseAmount INT
 );
 CREATE TABLE Customers (
     ID INT AUTO_INCREMENT PRIMARY KEY,
